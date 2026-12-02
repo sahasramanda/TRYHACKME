@@ -5,3 +5,8 @@ IoT device:	network-connected device with a single purpose.
 thermostat, smart doorbell, fitness tracker..
 embedded computer: computer built into another device.
 coffee maker controller, automatic door sensor, lamp dimmer chip..
+IoT vs embedded:
+both can be small & single-purpose.
+the difference is connectivity.
+IoT devices connect to a network to report data or receive commands.
+embedded computers might not connect to anything; they do their job inside the machine, often for years without anyone knowing they exist.
