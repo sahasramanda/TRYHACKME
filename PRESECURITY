@@ -11,3 +11,6 @@ both can be small & single-purpose.
 the difference is connectivity.
 IoT devices connect to a network to report data or receive commands.
 embedded computers might not connect to anything; they do their job inside the machine, often for years without anyone knowing they exist.
+we walk through automatic doors every day.
+a tiny computer inside the door frame was detecting our movement & signaling the motor to open.
+that’s embedded computing; invisible, reliable, everywhere.
