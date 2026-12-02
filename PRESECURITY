@@ -1,3 +1,7 @@
 unified extensible firmware interface (UEFI).
 note: we will often see the term BIOS mentioned instead of UEFI.
 BIOS does the same as UEFI but has mainly been replaced by UEFI.
+IoT device:	network-connected device with a single purpose.
+thermostat, smart doorbell, fitness tracker..
+embedded computer: computer built into another device.
+coffee maker controller, automatic door sensor, lamp dimmer chip..
